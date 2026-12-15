@@ -1,7 +1,7 @@
 <!-- Professional GitHub profile README | Update contact links and skills as needed. -->
 <div align="center">
 
-# OXMB
+# Bakkali Mohamed
 
 ### IT Infrastructure · Cybersecurity · DevSecOps
 
